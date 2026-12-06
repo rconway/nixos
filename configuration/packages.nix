@@ -60,6 +60,7 @@ in
     dnsutils
     p7zip
     openssl
+    file
     htop
     isd
     atuin
@@ -105,6 +106,8 @@ in
     distrobox
     drawio
     nodejs
+    asciinema
+    asciinema-agg
 
     # kubernetes
     kubectl
