@@ -67,7 +67,6 @@ in
     };
 
     # Home Manager's gnome-terminal module does not expose default-size options.
-    # Keep dconf usage scoped only to window size.
     dconf.settings = {
       "org/gnome/terminal/legacy/profiles:/:${gnomeTerminalDefaultProfileId}" = {
         default-size-columns = 132;
@@ -89,6 +88,10 @@ in
         display-mode = 0;
       };
 
+      "org/gnome/shell/extensions/coverflowalttab" = {
+        switcher-background-color = lib.gvariant.mkTuple [ 1.0 1.0 1.0 ];
+      };
+
       "org/gnome/shell/extensions/dash-to-dock" = {
         apply-custom-theme = false;
         background-opacity = 0.8;
@@ -100,10 +103,13 @@ in
         dock-position = "LEFT";
         extend-height = true;
         height-fraction = 0.9;
+        middle-click-action = "launch";
         multi-monitor = true;
         preferred-monitor = -2;
-        preferred-monitor-by-connector = "eDP-1";
-        scroll-action = "switch-workspace";
+        preferred-monitor-by-connector = "DP-5";
+        scroll-action = "cycle-windows";
+        shift-click-action = "minimize";
+        shift-middle-click-action = "launch";
         show-mounts = false;
         show-trash = false;
         transparency-mode = "FIXED";
