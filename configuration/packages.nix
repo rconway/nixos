@@ -50,6 +50,8 @@ in
     omnissa-horizon-client
     mpv
     fragments
+    bitwarden-desktop
+    bitwarden-cli
 
     # insync
     stable.insync
