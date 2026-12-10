@@ -17,6 +17,7 @@
       ./data-share.nix
       ./tailscale.nix
       ./dns-overrides.nix
+      ./bootvine.nix
       ./packages.nix
       ./gnome-extensions.nix
       ./home-manager.nix

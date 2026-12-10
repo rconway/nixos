@@ -23,6 +23,7 @@
 - `data-share.nix`: optional `/home/rconway/data` mount + Samba + prep service.
 - `tailscale.nix`: resolved + resolv.conf fix unit + tailscale.
 - `dns-overrides.nix`: static DNS overrides.
+- `bootvine.nix`: Bootvine boot animation and NixOS module import.
 - `packages.nix`: host system packages.
 - `gnome-extensions.nix`: GNOME extension packages.
 - `home-manager.nix`: Home Manager module import (from `master`).
