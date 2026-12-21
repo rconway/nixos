@@ -64,6 +64,7 @@ in
     openssl
     file
     htop
+    btop
     isd
     atuin
     tailscale
