@@ -91,6 +91,7 @@
   programs.zsh.enable = true;
   programs.zsh.interactiveShellInit = ''
     DISABLE_MAGIC_FUNCTIONS="true"
+    CASE_SENSITIVE="true"
   '';
   programs.zsh.ohMyZsh = {
     enable = true;
