@@ -30,14 +30,14 @@ jobs:
         uses: cachix/install-nix-action@v31.11.0
 
       - name: Update flake.lock
-        run: nix flake update --commit-lock-file --flake ./rconway
+        run: nix flake update --flake ./rconway
 
-      - name: Check if lockfile changed
+      - name: Commit and push lockfile
         run: |
-          if git diff --quiet; then
-            echo "No changes"
+          if git diff --quiet -- rconway/flake.lock; then
+            echo "No lockfile changes"
             exit 0
           fi
-
-      - name: Push changes
-        run: git push
+          git add rconway/flake.lock
+          git commit -m "Update rconway flake.lock"
+          git push origin "HEAD:${{ github.ref_name }}"
