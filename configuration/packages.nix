@@ -49,7 +49,7 @@ in
     stable.vaults
     omnissa-horizon-client
     mpv
-    fragments
+    transmission_4-gtk
     bitwarden-desktop
     bitwarden-cli
 
